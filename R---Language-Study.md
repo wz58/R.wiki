@@ -1,1 +1,2 @@
-Map
+**Map family of functions**
+
